@@ -38,7 +38,7 @@ ${\textsf{\color{#D7DA95}࣪‎˚⊱ 𑁍ࠬܓ ⋆˚}}$ㅤㅤㅤㅤㅤㅤㅤㅤ�
 
 ${\textsf{\color{#D7DA95}࣪‧₊˚♪ 𝄞₊˚⊹}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://gajushi-tsm.straw.page/" target="_blank">
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://gajushi-tsm.straw.page/" target="_blank">
   <img src="https://img.shields.io/badge/𝑺𝑻𝑹𝑨𝑾-ffffff?style=for-the-badge&labelColor=777590&color=777590">
 </a>
 
