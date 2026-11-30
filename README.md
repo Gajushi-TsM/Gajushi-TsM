@@ -26,27 +26,23 @@ ${\textsf{\color{#6CCFD2}𝐒𝐢𝐠𝐧 𝐦𝐲 𝐀𝐭𝐚 𝐚𝐧𝐝 �
 
 
 ${\textsf{\color{#D7DA95}࣪‎˚⊱ 𑁍ࠬܓ ⋆˚}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-<p align="center">
-  <a href="https://gajushi-tsm.atabook.org/">
-    <img src="https://img.shields.io/badge/ꪖȶꪖ-9473C8?style=flat&labelColor=6CCFD2" />
-  </a>
-</p>
-
-
-
-
+ㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://gajushi-tsm.atabook.org/" target="_blank">
+  <img src="https://img.shields.io/badge/𝑨𝑻𝑨-ffffff?style=for-the-badge&labelColor=9473C8&color=9473C8">
+</a>
+ㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤ
 <center><img src="https://github.com/user-attachments/assets/b0621866-67bb-45e1-bc34-421d6efe0515" width="100%"></center>
 
 
 
-${\textsf{\color{#D7DA95}࣪‧₊˚♪ 𝄞₊˚⊹}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">
-  <a href="https://gajushi-tsm.straw.page/">
-    <img src="https://img.shields.io/badge/ᦓȶɿꪖꪝ-777590?style=flat&labelColor=8dcbbf" />
-  </a>
-</p>
-
-
-
+${\textsf{\color{#D7DA95}࣪‧₊˚♪ 𝄞₊˚⊹}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://gajushi-tsm.straw.page/" target="_blank">
+  <img src="https://img.shields.io/badge/𝑺𝑻𝑹𝑨𝑾-ffffff?style=for-the-badge&labelColor=777590&color=777590">
+</a>
+ㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤ
 ${\textsf{\color{#D7DA95}꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦ ꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦ ꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦}}$
 
 
