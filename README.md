@@ -41,11 +41,11 @@ ${\textsf{\color{#D7DA95}࣪‧₊˚♪ 𝄞₊˚⊹}}$ㅤㅤㅤㅤㅤㅤㅤㅤ�
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://gajushi-tsm.straw.page/" target="_blank">
   <img src="https://img.shields.io/badge/𝑺𝑻𝑹𝑨𝑾-ffffff?style=for-the-badge&labelColor=777590&color=777590">
 </a>
+
 ㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤ
 ${\textsf{\color{#D7DA95}꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦ ꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦ ꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦}}$
-
-
+ㅤㅤㅤㅤㅤㅤㅤㅤ
 
 <center><img src="https://github.com/user-attachments/assets/19bb7a28-94f1-4396-900f-ab743bc1532d" width="100%"></center>
 
