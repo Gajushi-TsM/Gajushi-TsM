@@ -50,6 +50,14 @@ ${\textsf{\color{#D7DA95}꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦ ꒷꒦︶꒷꒦︶
 ㅤㅤㅤㅤㅤㅤㅤㅤ
 
 <center><img src="https://github.com/user-attachments/assets/19bb7a28-94f1-4396-900f-ab743bc1532d" width="100%"></center>
+ㅤㅤㅤㅤ
+
+ㅤㅤㅤㅤ
+
+${\textsf{\color{#C0392B}࣪𝒅𝒏𝒊 : 𝒍𝒂𝒘𝒍𝒖 𝒂𝒏𝒅 𝒂𝒏𝒚 𝒄𝒉𝒂𝒓𝒂𝒄𝒕𝒆𝒓 𝒔𝒉𝒊𝒑 𝒘𝒊𝒕𝒉 𝒍𝒂𝒘‎}}$ㅤ
+ㅤㅤㅤㅤ
+
+ㅤㅤㅤㅤ
 
 
 ${\textsf{\color{#D7DA95}─── ⋆⋅☆⋅⋆ ── ─── ⋆⋅☆⋅⋆ ── ─── ⋆⋅☆⋅⋆}}$
