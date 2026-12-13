@@ -60,6 +60,16 @@ ${\textsf{\color{#C0392B} ֺּׅ𓏽⑅ 𝒅𝒏𝒊 : 𝒍𝒂𝒘𝒍𝒖 𝒂
 ㅤㅤㅤㅤ
 
 
+<details>
+<summary> pt tysm</summary>
+
+- @ponytown-vietnam
+- @pt-fandom
+
+</details>
+ㅤㅤㅤㅤ
+ㅤㅤㅤㅤ
+
 ${\textsf{\color{#D7DA95}─── ⋆⋅☆⋅⋆ ── ─── ⋆⋅☆⋅⋆ ── ─── ⋆⋅☆⋅⋆}}$
 
 ${\textsf{\color{#6CCFD2}𝑫𝒐 𝒏𝒐𝒕 𝒄𝒐𝒑𝒚 𝒎𝒚 𝒔𝒌𝒊𝒏⸝⸝ 𝑰𝒏𝒔𝒑𝒐 ᵎᵎ ᨳ𐔌՞҂ ˕ ֊՞𐦯ᜊ}}$
