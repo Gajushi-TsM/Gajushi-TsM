@@ -61,10 +61,10 @@ ${\textsf{\color{#C0392B} ֺּׅ𓏽⑅ 𝒅𝒏𝒊 : 𝒍𝒂𝒘𝒍𝒖 𝒂
 
 
 <details>
-<summary> pt tysm</summary>
+<summary> pt awards</summary>
 
-- @ponytown-vietnam
-- @pt-fandom
+- [@ponytown-vietnam](https://github.com/ponytown-vietnam)
+- [@pt-fandom](https://github.com/pt-fandom)
 
 </details>
 ㅤㅤㅤㅤ
