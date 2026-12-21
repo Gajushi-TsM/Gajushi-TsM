@@ -68,7 +68,9 @@ ${\textsf{\color{#C0392B} ֺּׅ𓏽⑅ 𝒅𝒏𝒊 : 𝒍𝒂𝒘𝒍𝒖 𝒂
 - [@ponytown-vietnam](https://github.com/ponytown-vietnam)
 - [@pt-fandom](https://github.com/pt-fandom)
 - [@THE-TEMPIST](https://github.com/THE-TEMPIST)
-
+- [@Knox-Event](https://github.com/Knox-Event)
+- [@PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS)
+ 
 </details>
 
 
