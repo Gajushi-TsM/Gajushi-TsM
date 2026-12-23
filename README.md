@@ -70,6 +70,7 @@ ${\textsf{\color{#C0392B} ֺּׅ𓏽⑅ 𝒅𝒏𝒊 : 𝒍𝒂𝒘𝒍𝒖 𝒂
 - [@THE-TEMPIST](https://github.com/THE-TEMPIST)
 - [@Knox-Event](https://github.com/Knox-Event)
 - [@PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS)
+- [@pt-everypony](https://github.com/pt-everypony)
  
 </details>
 
